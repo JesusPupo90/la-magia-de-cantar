@@ -42,7 +42,7 @@ export default async function Home() {
       )}
       <EmpresasEInstituciones />
       <TestimoniosSection />
-      <PromoFlowManager />
+      {/* <PromoFlowManager /> */}
       {/* <DemoEstetica /> */}
     </main>
   );
